@@ -1,0 +1,1 @@
+make_heap(arr,arr+n);
