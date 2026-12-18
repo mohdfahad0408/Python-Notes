@@ -1,0 +1,11 @@
+EmployeeID,Name,Age,Department,Salary,City,Experience
+101,Aman,22,IT,30000,Lucknow,1
+102,Ravi,24,HR,25000,Delhi,2
+103,Priya,23,IT,35000,Kanpur,1
+104,Neha,25,Sales,28000,Jaipur,3
+105,Rahul,22,HR,27000,Lucknow,1
+106,Ankit,26,Finance,40000,Delhi,4
+107,Simran,24,Marketing,32000,Noida,2
+108,Karan,27,IT,45000,Mumbai,5
+109,Pooja,23,Sales,29000,Agra,1
+110,Vikas,28,Finance,42000,Kanpur,6

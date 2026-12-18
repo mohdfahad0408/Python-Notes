@@ -1,6 +1,20 @@
-from collections import Counter
-courses = [('Python', 4800), ('SQL', 3200), ('Excel', 2100),
-('Power BI', 5600), ('Statistics', 3900), ('Tableau', 5100)]
+def my_generator():
 
-a=Counter("helloeveryobe")
-print(a)
+    print("First")
+
+    yield 10
+
+    print("Second")
+
+    yield 20
+
+    print("Third")
+
+    yield 30
+
+
+gen = my_generator()
+
+# print(next(gen))
+# print(next(gen))
+# print(next(gen))
